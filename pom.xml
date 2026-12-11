@@ -251,7 +251,7 @@
           <artifactId>maven-surefire-plugin</artifactId>
           <version>${plugin.maven-surefire-plugin}</version>
           <configuration>
-            <argLine>
+            <argLine>@{argLine}
               <!--
                 deny all reflective access except:
                  - java.management/javax.management.modelmbean for org.jolokia.jmx.JolokiaMBeanServerTest
@@ -1169,6 +1169,8 @@
   </dependencyManagement>
 
   <properties>
+    <!-- Empty default, so @{argLine} resolves when no plugin (such as JaCoCo) sets it. -->
+    <argLine></argLine>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
 

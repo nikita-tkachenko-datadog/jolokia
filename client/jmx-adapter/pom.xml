@@ -194,7 +194,7 @@
           <reuseForks>false</reuseForks>
           <forkCount>1</forkCount>
           <!-- for IJ: https://www.jetbrains.com/help/idea/running-tests.html -->
-          <argLine>
+          <argLine>@{argLine}
             -Djava.util.logging.config.file=target/test-classes/logging.properties
             <!-- We used to need these properties in surefire configuration, but now we control the RMI Connector programmatically -->
 <!--            -Dcom.sun.management.jmxremote-->
